@@ -32,20 +32,20 @@
     "updated_at": "2026-07-22T14:47:25.458Z"
   },
   {
-    "ticker": "RELIANCE",
-    "name": "RELIANCE",
-    "sector": null,
-    "credibility_score": 63,
-    "coverage": "Q3 FY25–Q2 FY27",
-    "updated_at": "2026-11-01T12:39:23.038Z"
-  },
-  {
     "ticker": "DEVYANI",
     "name": "DEVYANI",
     "sector": null,
     "credibility_score": 67,
     "coverage": "Q1 FY25–Q4 FY26",
     "updated_at": "2026-07-20T19:18:17.838Z"
+  },
+  {
+    "ticker": "RELIANCE",
+    "name": "RELIANCE",
+    "sector": null,
+    "credibility_score": 67,
+    "coverage": "Q3 FY25–Q2 FY27",
+    "updated_at": "2026-12-02T01:00:01.578Z"
   },
   {
     "ticker": "INFY",
